@@ -1,0 +1,12 @@
+{
+  "max_inventory_age_days": 7,
+  "platforms": {
+    "Windows demo": [
+      {"patch_id": "KB-DEMO-001", "due": "2026-12-11"},
+      {"patch_id": "KB-DEMO-002", "due": "2026-12-20"}
+    ],
+    "Linux demo": [
+      {"patch_id": "FIX-DEMO-91", "due": "2026-12-10"}
+    ]
+  }
+}

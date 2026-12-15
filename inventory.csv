@@ -1,0 +1,5 @@
+asset_id,platform,observed_on,installed_patches
+demo-laptop-01,Windows demo,2026-12-12,KB-DEMO-001
+demo-laptop-02,Windows demo,2026-12-12,
+demo-server-01,Linux demo,2026-11-30,FIX-DEMO-91
+demo-laptop-03,Untracked demo,2026-12-12,
